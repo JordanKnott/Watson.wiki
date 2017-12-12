@@ -1,12 +1,15 @@
-Welcome to the Watson Wiki!
+# Welcome to the Watson Wiki! #
 
-Since I have made a number of changes to this fork of Watson, I felt it best to create some documentation for these changes (in the event someone else would like to use my fork 😄).
+Instead of a full site for documentation like the original Watson has, I felt a Wiki would be a better place to document the changes I've made in my personal fork.
 
-The documentation found at [here](https://tailordev.github.io/Watson) is correct unless an entry here states otherwise.
+The original documentation can be found at [here](https://tailordev.github.io/Watson). It is correct unless an entry here states otherwise.
 
-The major changes that are found in this fork is:
+Here are the major changes I've made in this fork. Click on a change to view the Wiki page dedicated to explaining it:
 
-* Add log messages to frames and log command output
-* Plug-able backends
-* Better customization of output colors and format
-* Sensible defaults
+* [Add log messages to frames and log command output][log-message]
+* [Better customization of output colors and format][config-changes]
+* [Plug-able backends][plugable-backends]
+
+[log-message]: https://github.com/JordanKnott/Watson/wiki/Frame-Messages-(Comments)
+[config-changes]: https://github.com/JordanKnott/Watson/wiki/Configuration-Changes
+[plugable-backends]: https://github.com/JordanKnott/Watson/wiki/Plugable-Backend
